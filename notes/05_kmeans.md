@@ -1,39 +1,44 @@
 # 5 · K-means and k-means++
 
-> Fill this in **before** coding (about 15 min). Key ideas: Lloyd's algorithm, inertia, D² seeding.
-> Code: `mlscratch/kmeans.py` · Test: `pytest -k kmeans` · Drill: `python drill.py start kmeans`
+[← Gaussian Naive Bayes](04_naive_bayes.md) · [Overview](../README.md) · **Next: [Decision tree (CART) →](06_decision_tree.md)**
+
+> Guide in progress. Key ideas: Lloyd's algorithm, inertia, D² seeding.
+> Code: [`mlscratch/kmeans.py`](../mlscratch/kmeans.py) · Test: `pytest -k kmeans` · Drill: `python drill.py start kmeans`
+> Follows the same structure as the [linear regression guide](01_linear_regression.md).
 
 ## 1. Intuition
-_One or two sentences you could say to an interviewer._
 
 ## 2. Model
-$$ $$
 
-## 3. Objective / criterion
-$$ $$
+## 3. Objective
 
 ## 4. Derivation
-_Gradient or update rule, step by step._
 
-## 5. Algorithm
+## 5. Training / algorithm
+
+## 6. Core Python code
+
+```python
 ```
-```
 
-## 6. Complexity
-- Training:
-- Prediction:
+## 7. Using scikit-learn
 
-## 7. Assumptions and failure modes
--
+## 8. Evaluation metrics
 
-## 8. Interview Q&A
-1.
-2.
-3.
-4.
-5.
+## 9. Assumptions and diagnostics
 
-**Common bugs:**
+## 10. When is it the right choice?
+
+## 11. Applications
+
+## 12. Complexity
+
+## 13. Interview Q&A
+
+## 14. Resources and books
 
 ---
-**Progress:** derived ☐ · implemented ☐ · tests pass ☐ · drill #1 ☐ (__ min) · drill #2 ☐ (__ min)
+
+### What's next
+
+**[Decision tree (CART) →](06_decision_tree.md)**

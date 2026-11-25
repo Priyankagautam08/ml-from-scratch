@@ -4,10 +4,13 @@
     python drill.py start knn                # blank copy in practice/, timer starts
     python drill.py check knn                # test your latest practice file + time taken
     python drill.py check knn practice/knn_20261125_1830.py
+    python drill.py progress                 # your private progress table
 
-Your practice files live in practice/ (git-ignored), so the tested
-implementation in mlscratch/ is never overwritten.
+Your practice files and progress log live in practice/ (git-ignored), so the
+tested implementation in mlscratch/ is never overwritten and your progress
+stays on your machine.
 """
+import csv
 import glob
 import os
 import shutil
@@ -63,21 +66,47 @@ def check(algo, path=None):
     minutes = (time.time() - os.path.getctime(path)) / 60
     env = dict(os.environ, DRILL_FILE=os.path.abspath(path), DRILL_ALGO=algo)
     test_key = ALGOS[algo]
-    code = subprocess.call([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider",
-                            "-W", "ignore", "-k", test_key, os.path.join(ROOT, "tests")], env=env)
+    run = subprocess.run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider",
+                          "-W", "ignore", "-k", test_key, os.path.join(ROOT, "tests")],
+                         env=env, capture_output=True, text=True)
+    print(run.stdout[-3000:], run.stderr[-1000:], sep="")
+    code = run.returncode
+    if code == 0 and "skipped" in run.stdout.splitlines()[-1]:
+        code = 1  # an unfinished attempt (NotImplementedError) is not a pass
     verdict = "within" if minutes <= TIME_LIMIT_MIN else "OVER"
+    log = os.path.join(ROOT, "practice", "progress_log.csv")
+    new = not os.path.exists(log)
+    with open(log, "a", newline="") as fh:
+        w = csv.writer(fh)
+        if new:
+            w.writerow(["date", "algorithm", "passed", "minutes", "file"])
+        w.writerow([f"{datetime.now():%Y-%m-%d %H:%M}", algo, code == 0,
+                    round(minutes), os.path.basename(path)])
     print(f"\nTime since start: {minutes:.0f} min ({verdict} the {TIME_LIMIT_MIN}-min limit).")
-    if code == 0:
-        print("Note: 'skipped' means a method still raises NotImplementedError.")
+    print("PASSED" if code == 0 else "Not passed yet ('skipped' = a method still raises NotImplementedError).")
     sys.exit(code)
 
 
+def progress():
+    log = os.path.join(ROOT, "practice", "progress_log.csv")
+    rows = list(csv.DictReader(open(log))) if os.path.exists(log) else []
+    print(f"{'algorithm':20s} {'attempts':>8s} {'passed':>7s} {'best min':>9s} {'last':>17s}")
+    for a in ALGOS:
+        r = [x for x in rows if x["algorithm"] == a]
+        ok = [int(x["minutes"]) for x in r if x["passed"] == "True"]
+        print(f"{a:20s} {len(r):8d} {len(ok):7d} {(min(ok) if ok else '-'):>9} "
+              f"{(r[-1]['date'] if r else '-'):>17s}")
+
+
 if __name__ == "__main__":
-    if len(sys.argv) < 2 or sys.argv[1] not in {"list", "start", "check"}:
+    if len(sys.argv) < 2 or sys.argv[1] not in {"list", "start", "check", "progress"}:
         sys.exit(__doc__)
     if sys.argv[1] == "list":
         for a in ALGOS:
             print(a)
+        sys.exit(0)
+    if sys.argv[1] == "progress":
+        progress()
         sys.exit(0)
     if len(sys.argv) < 3 or sys.argv[2] not in ALGOS:
         sys.exit(f"Pick one of: {', '.join(ALGOS)}")
