@@ -1,17 +1,17 @@
-<p align="center"><img src="assets/banner.png" alt="ML from Scratch: 30 days, 11 algorithms + attention, NumPy only" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="30 Days of ML Foundations: end to end, from scratch" width="100%"></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy_only-013243?logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/tested_against-scikit--learn-F7931E?logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/30--day_challenge-started_24_Nov_2026-7B2CBF" />
+  <img src="https://img.shields.io/badge/30_days_of_ML_foundations-started_24_Nov_2026-7B2CBF" />
 </p>
 
-The core machine-learning algorithms implemented in **NumPy only**. Each comes with a full guide page (intuition, math derivation, core code, scikit-learn usage, evaluation metrics, when to use it, applications and reading list), tests that compare it against scikit-learn, and timed drills for ML coding interviews.
+**30 Days of ML Foundations, end to end and from scratch.** A structured 30-day path that builds the machine-learning foundation interviews and research rely on: the math behind each algorithm, a NumPy-only implementation, how to evaluate it, when to use it, and how it shows up in real projects. Each algorithm comes with a full guide page (intuition, math derivation, core code, scikit-learn usage, evaluation metrics, when to use it, applications and reading list), tests that compare it against scikit-learn, and timed drills for ML coding interviews.
 
-**Follow along:** one topic a day for 30 days. Fork the repo, start at Day 1, and use the guides, tests and drills below.
+**Follow along:** one topic a day for 30 days, from linear regression to neural networks, attention, validation and mock interviews. Fork the repo, start at Day 1, and use the guides, tests and drills below.
 
-## 30-day roadmap
+## The 30-day roadmap
 
 <p align="center"><img src="assets/roadmap_30_days.png" alt="30-day roadmap" width="100%"></p>
 

@@ -30,8 +30,8 @@ def panel(ax, title, color):
 
 # ----------------------------------------------------------------------------- banner
 fig = plt.figure(figsize=(14, 5.6), facecolor=BG)
-fig.text(0.04, 0.80, "ML from Scratch", color=INK, fontsize=38, weight="bold")
-fig.text(0.04, 0.70, "30 days · 11 algorithms + attention · NumPy only", color="#E9C46A", fontsize=16)
+fig.text(0.04, 0.80, "30 Days of ML Foundations", color=INK, fontsize=38, weight="bold")
+fig.text(0.04, 0.70, "End to end, from scratch · 11 algorithms + attention · NumPy only", color="#E9C46A", fontsize=16)
 fig.text(0.04, 0.59, "derive the math  →  write the code  →  test against scikit-learn  →  drill against the clock",
          color=MUTED, fontsize=12)
 
@@ -94,12 +94,12 @@ plt.close(fig)
 
 # ----------------------------------------------------------------------------- 30-day roadmap
 fig, ax = plt.subplots(figsize=(14, 8.6), facecolor="white")
-ax.set_xlim(-0.1, 7); ax.set_ylim(5.75, -1.0); ax.axis("off")
-ax.text(0, -0.62, "30-day roadmap", fontsize=20, weight="bold", color="#0F172A", va="center")
+ax.set_xlim(-0.1, 7); ax.set_ylim(5.75, -1.45); ax.axis("off")
+ax.text(0, -1.12, "30 days to strong ML foundations", fontsize=20, weight="bold", color="#0F172A", va="center")
 for i, (key, (name, col)) in enumerate(PHASES.items()):
-    lx, ly = 3.1 + (i % 3) * 1.33, -0.78 + (i // 3) * 0.32
+    lx, ly = 0.02 + (i % 3) * 1.6, -0.62 + (i // 3) * 0.3
     ax.add_patch(FancyBboxPatch((lx, ly - 0.09), 0.14, 0.18, boxstyle="round,pad=0.02", fc=col, ec="none"))
-    ax.text(lx + 0.2, ly, name, fontsize=9.5, va="center", color="#334155")
+    ax.text(lx + 0.2, ly, name, fontsize=10, va="center", color="#334155")
 for day, phase, label, _ in DAYS:
     r, c = divmod(day - 1, 7)
     col = PHASES[phase][1]
