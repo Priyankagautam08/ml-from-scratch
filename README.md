@@ -1,14 +1,98 @@
-# ML from scratch
+<p align="center"><img src="assets/banner.png" alt="ML from Scratch: 30 days, 11 algorithms + attention, NumPy only" width="100%"></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy_only-013243?logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/tested_against-scikit--learn-F7931E?logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/30--day_challenge-started_24_Nov_2026-7B2CBF" />
+</p>
 
 The core machine-learning algorithms implemented in **NumPy only**. Each comes with a full guide page (intuition, math derivation, core code, scikit-learn usage, evaluation metrics, when to use it, applications and reading list), tests that compare it against scikit-learn, and timed drills for ML coding interviews.
 
-![python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![numpy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![tests](https://img.shields.io/badge/tested%20against-scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+**Follow along:** one topic a day for 30 days. Fork the repo, start at Day 1, and use the guides, tests and drills below.
+
+## 30-day roadmap
+
+<p align="center"><img src="assets/roadmap_30_days.png" alt="30-day roadmap" width="100%"></p>
+
+**A day in the challenge (about 1.5 hours):** 15 min math → 25 min code on a timer → `pytest` against scikit-learn → interview Q&A out loud.
+**Every 7th day:** a mini-project using only your own implementations, plus timed re-drills of earlier algorithms.
+
+<details open>
+<summary><b>Week 1 · Linear models and probability</b> (days 1–7)</summary>
+
+| Day | Topic | What you do |
+|---|---|---|
+| 1 | [Linear regression](notes/01_linear_regression.md) | Derive squared loss, normal equations and the gradient; implement closed form + gradient descent; MAE/RMSE/R² |
+| 2 | [Ridge & lasso](notes/01_linear_regression.md) | Add L2/L1, compare with scikit-learn Ridge/Lasso, read residual plots; first timed drill of linear regression |
+| 3 | [Logistic regression](notes/02_logistic_regression.md) | Sigmoid, cross-entropy, derive the (p − y) gradient; implement with batch gradient descent |
+| 4 | [Classification metrics](notes/02_logistic_regression.md) | Confusion matrix, precision/recall, F1, ROC-AUC, log-loss, thresholds and class imbalance |
+| 5 | [k-nearest neighbours](notes/03_knn.md) | Vectorised pairwise distances, majority vote, choosing k, why scaling matters |
+| 6 | [Naive Bayes](notes/04_naive_bayes.md) | Bayes' rule, the independence assumption, Gaussian likelihoods in log-space |
+| 7 | Project 1 + drills | Credit-default mini-project with your own linear, logistic, KNN and NB; redo 2 drills against the clock |
+
+</details>
+
+<details>
+<summary><b>Week 2 · Clustering and trees</b> (days 8–14)</summary>
+
+| Day | Topic | What you do |
+|---|---|---|
+| 8 | [K-means](notes/05_kmeans.md) | Lloyd's algorithm, inertia, convergence; k-means++ seeding |
+| 9 | [Choosing k](notes/05_kmeans.md) | Elbow, silhouette, restarts; drills on KNN and Naive Bayes |
+| 10 | [Decision tree I](notes/06_decision_tree.md) | Gini vs entropy, information gain, best-split search over thresholds |
+| 11 | [Decision tree II](notes/06_decision_tree.md) | Recursive growth, stopping rules, depth vs overfitting; drill |
+| 12 | [Random forest](notes/07_random_forest.md) | Bootstrap samples, random feature subsets, majority vote, out-of-bag error |
+| 13 | [Gradient boosting](notes/08_gradient_boosting.md) | Residuals as negative gradients, regression trees, learning rate vs number of trees |
+| 14 | Project 2 + drills | Fraud/credit tabular project: tree vs forest vs boosting; redo 2 drills |
+
+</details>
+
+<details>
+<summary><b>Week 3 · Geometry and neural networks</b> (days 15–21)</summary>
+
+| Day | Topic | What you do |
+|---|---|---|
+| 15 | [Linear SVM](notes/09_svm.md) | Margins, hinge loss, subgradient descent, the role of C |
+| 16 | [Kernels & duality](notes/09_svm.md) | The dual problem, the kernel trick (RBF) intuition; drill SVM |
+| 17 | [PCA](notes/10_pca.md) | Covariance, eigenvectors vs SVD, explained variance |
+| 18 | [PCA in practice](notes/10_pca.md) | Compression, visualisation, whitening, choosing the number of components; drill |
+| 19 | [Neural net: forward](notes/11_mlp.md) | Layers, ReLU, softmax, cross-entropy, He initialisation |
+| 20 | [Backpropagation](notes/11_mlp.md) | Derive the chain rule by hand, gradient checking with finite differences |
+| 21 | Project 3 + drills | Digits: PCA + MLP vs SVM, all from scratch; redo 2 drills |
+
+</details>
+
+<details>
+<summary><b>Week 4 · Attention and interview mastery</b> (days 22–28)</summary>
+
+| Day | Topic | What you do |
+|---|---|---|
+| 22 | [Attention (bonus)](notes/12_attention.md) | Q·Kᵀ/√d, masking, stable softmax, multi-head shapes |
+| 23 | Validation & leakage | Cross-validation, bias–variance, data leakage, train/val/test by time |
+| 24 | Preprocessing from scratch | Standardisation, one-hot encoding, imputation, pipelines without leaks |
+| 25 | Mock interview 1 | Two random algorithms from a blank file, 25 min each, then explain them out loud |
+| 26 | Mock interview 2 | One algorithm + one ML design question: which model, which metric, why |
+| 27 | Theory sprint | Rapid-fire Q&A across all 12 guides; fill the gaps you find |
+| 28 | Capstone project | End-to-end problem using only your own implementations, compared with scikit-learn |
+
+</details>
+
+<details>
+<summary><b>Final days</b> (days 29–30)</summary>
+
+| Day | Topic | What you do |
+|---|---|---|
+| 29 | Mock interview 3 | Full timed run across phases; fix your slowest algorithm |
+| 30 | Ship & share | Polish the repo, write a short blog / LinkedIn post on what you learned |
+
+</details>
 
 ## Why build them from scratch?
 
 Calling `model.fit()` hides the ideas that interviews and research actually test: what the loss is, how its gradient is derived, why an algorithm converges, and what breaks when its assumptions fail. Writing each algorithm in a few dozen lines of NumPy, and checking it against scikit-learn, makes those ideas concrete.
 
-## Roadmap
+## Algorithms
 
 The algorithms are ordered so that each one reuses ideas from the previous ones.
 
@@ -54,7 +138,7 @@ Every guide follows the structure of the [linear regression guide](notes/01_line
 2. **Implement (25-minute timer):** write `mlscratch/<algorithm>.py` with NumPy only.
 3. **Test:** `pytest -k <algorithm>` checks your output against scikit-learn.
 4. **Explain:** answer the interview questions out loud.
-5. **Drill:** a few days later, `python drill.py start <algorithm>` gives a blank file. Rewrite it from memory, then run `python drill.py check <algorithm>`.
+5. **Drill:** a few days later, `python drill.py start <algorithm>` gives a blank file. Rewrite it from memory, then run `python drill.py check <algorithm>`. `python drill.py progress` shows your own attempts and best times; they stay on your machine.
 
 ## Setup
 
@@ -71,7 +155,8 @@ pytest -q                     # algorithms not written yet show as "skipped"
 mlscratch/        one file per algorithm (NumPy only)
 tests/            each test compares the implementation with scikit-learn
 notes/            one guide page per algorithm
-notes/figures/    figures and the scripts that generate them
+notes/figures/    figures for the guides, and the scripts that generate them
+assets/           front-page banner, 30-day roadmap (plan.py is the single source of the plan)
 drill.py          timed re-implementation from a blank file
 ```
 
