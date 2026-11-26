@@ -244,4 +244,6 @@ Use the closed form up to a few thousand features; use (mini-batch) gradient des
 
 ### What's next
 
+**Day 2 of the plan: [Ridge & lasso →](01b_ridge_lasso.md)** Add an L2 or L1 penalty to this same model.
+
 **[2 · Logistic regression →](02_logistic_regression.md)** Same linear model and the same gradient-descent loop, but squashed through a sigmoid to predict probabilities for classification, with cross-entropy instead of squared error. The gradient comes out almost identical: $\frac{1}{n}X^\top(p - y)$.

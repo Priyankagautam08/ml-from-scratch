@@ -24,7 +24,7 @@
 | Day | Topic | What you do |
 |---|---|---|
 | 1 | [Linear regression](notes/01_linear_regression.md) | Derive squared loss, normal equations and the gradient; implement closed form + gradient descent; MAE/RMSE/R² |
-| 2 | [Ridge & lasso](notes/01_linear_regression.md) | Add L2/L1, compare with scikit-learn Ridge/Lasso, read residual plots; first timed drill of linear regression |
+| 2 | [Ridge & lasso](notes/01b_ridge_lasso.md) | Add L2/L1, compare with scikit-learn Ridge/Lasso, read residual plots; first timed drill of linear regression |
 | 3 | [Logistic regression](notes/02_logistic_regression.md) | Sigmoid, cross-entropy, derive the (p − y) gradient; implement with batch gradient descent |
 | 4 | [Classification metrics](notes/02_logistic_regression.md) | Confusion matrix, precision/recall, F1, ROC-AUC, log-loss, thresholds and class imbalance |
 | 5 | [k-nearest neighbours](notes/03_knn.md) | Vectorised pairwise distances, majority vote, choosing k, why scaling matters |
