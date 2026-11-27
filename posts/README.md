@@ -5,5 +5,6 @@ One short post per day of the [30 Days of ML Foundations](../README.md) plan, wi
 | Day | Topic | Post | Full guide |
 |---|---|---|---|
 | 2 | Ridge vs lasso | [post](day02_ridge_lasso.md) · [image](day02_ridge_lasso.png) | [guide](../notes/01b_ridge_lasso.md) |
+| 3 | Logistic regression | [post](day03_logistic_regression.md) · [image](day03_logistic_regression.png) | [guide](../notes/02_logistic_regression.md) |
 
 Regenerate a figure with, for example, `python posts/make_day02_image.py`.
