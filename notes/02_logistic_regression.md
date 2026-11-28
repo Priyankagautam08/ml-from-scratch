@@ -1,6 +1,6 @@
 # 2 · Logistic regression (Day 3)
 
-[← Day 2 · Ridge & lasso](01b_ridge_lasso.md) · [Overview](../README.md) · **Next: [k-nearest neighbours →](03_knn.md)**
+[← Day 2 · Ridge & lasso](01b_ridge_lasso.md) · [Overview](../README.md) · **Next: [Classification metrics →](02b_classification_metrics.md)**
 
 The baseline for classification. It is linear regression's score, passed through a sigmoid so the output is a probability. Most of the ideas carry over directly to neural networks: a linear layer, a non-linearity, cross-entropy loss and the gradient $(p - y)$.
 
@@ -155,7 +155,7 @@ Breast-cancer data: 569 tumours, 30 features, 63% benign, stratified 75/25 split
 | scikit-learn, same penalty ($C = 1/(n\lambda)$) | 95.1% | 0.099 | 0.994 |
 | scikit-learn default ($C = 1$) | 95.8% | 0.086 | 0.995 |
 
-Metrics to know (Day 4 covers them in depth):
+Metrics to know ([Day 4](02b_classification_metrics.md) covers them in depth):
 - **Log-loss** scores the probabilities themselves. Lower is better. A model predicting 0.5 everywhere scores 0.693.
 - **ROC-AUC**: the probability that a random positive gets a higher score than a random negative. It does not depend on the threshold.
 - **Precision, recall, F1** depend on the threshold. The default 0.5 is rarely the best choice for imbalanced data.
@@ -242,6 +242,6 @@ Common bugs:
 
 ### What's next
 
-**Day 4 · Classification metrics** (same guide family): confusion matrix, precision and recall, F1, ROC-AUC vs PR-AUC, log-loss and choosing a threshold.
+**[Day 4 · Classification metrics](02b_classification_metrics.md):** confusion matrix, precision and recall, F1, ROC-AUC vs PR-AUC, log-loss and choosing a threshold.
 
 **[3 · k-nearest neighbours →](03_knn.md)** A completely different idea: no training at all, just distances to stored examples.
