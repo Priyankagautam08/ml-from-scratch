@@ -2,7 +2,7 @@
 
 ![Ridge vs lasso](day02_ridge_lasso.png)
 
-Yesterday I built linear regression from scratch. Today I added one term to the loss. That one term changes how the model behaves.
+Day 1 was linear regression. Day 2 adds one term to its loss. That one term changes how the model behaves.
 
 🔹 **Ridge (L2):** loss + λ‖β‖²
 It shrinks all the weights smoothly. None of them reach zero. It's good when features are correlated and the plain least-squares fit is unstable.
@@ -12,16 +12,15 @@ It pushes some weights to exactly zero, so it selects features for you.
 
 **Why does lasso give zeros?** Look at the left panel. The L1 constraint is a diamond with sharp corners. The loss contours usually touch it at a corner, where one weight is exactly 0. The L2 constraint is a circle with no corners, so ridge shrinks the weights but never zeroes them.
 
-**What I saw on the diabetes dataset (10 features, 75/25 split):**
+**Results on the diabetes dataset (10 features, 75/25 split):**
 - Ridge, α = 100: test R² 0.379, better than plain OLS (0.359). Shrinking helps.
 - Lasso, α = 10: kept only 4 of 10 features (bmi, bp, s3, s5) with test R² 0.332.
 - Ridge, at any α: 0 features dropped.
 
-**What I did today:**
-- ✅ Derived the ridge closed form (XᵀX + λI)⁻¹Xᵀy, with the bias left unpenalised.
-- ✅ Wrote lasso with coordinate descent and soft thresholding in NumPy.
-- ✅ Matched scikit-learn's Ridge and Lasso to about 1e-8.
-- ✅ First timed drill: linear regression from a blank file in 25 minutes.
+**In today's guide:**
+- ✅ The ridge closed form (XᵀX + λI)⁻¹Xᵀy, derived with the bias left unpenalised.
+- ✅ Lasso with coordinate descent and soft thresholding in NumPy.
+- ✅ Code that matches scikit-learn's Ridge and Lasso to about 1e-8.
 
 **Interview takeaways:**
 1. Standardise features before using a penalty. Otherwise the penalty is unfair to features with small scales.
