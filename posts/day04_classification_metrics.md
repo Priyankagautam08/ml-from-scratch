@@ -11,7 +11,7 @@ Precision = TP / (TP + FP): of what I flagged, how much was real?
 Recall = TP / (TP + FN): of what was real, how much did I catch?
 F1 is their harmonic mean, so it is high only when both are.
 
-🔹 **0.5 is a default, not a law.** On Day 3's cancer model, moving the threshold from 0.5 to 0.1 cut missed cancers from 3 to 1, at the cost of 10 more false alarms. For screening, that is a good trade.
+🔹 **0.5 is a default, not a law.** On a logistic-regression cancer model, moving the threshold from 0.5 to 0.1 cut missed cancers from 3 to 1, at the cost of 10 more false alarms. For screening, that is a good trade.
 
 🔹 **ROC-AUC is a ranking score.** It is the chance that a random cancer scores higher than a random benign tumour. Mine is 0.995.
 

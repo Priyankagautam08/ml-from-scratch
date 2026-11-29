@@ -28,7 +28,7 @@ def style(ax, title, color):
     ax.set_title(title, color=color, fontsize=12.5, weight="bold", pad=8)
 
 
-# Day 3's model, but with malignant = 1 (the class we want to catch)
+# Day 3's method with malignant = 1. Flipping labels changes the stratified split, so it is a different test set.
 X, y = load_breast_cancer(return_X_y=True); y = 1 - y
 Xtr, Xte, ytr, yte = train_test_split(X, y, test_size=0.25, stratify=y, random_state=0)
 sc = StandardScaler().fit(Xtr); Xtr, Xte = sc.transform(Xtr), sc.transform(Xte)

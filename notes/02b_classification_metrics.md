@@ -8,7 +8,7 @@ A classifier gives a score. A metric decides whether that score is good. Pick th
 
 ![Classification metrics overview](figures/classification_metrics/01_overview.png)
 
-> Setup for every number on this page: Day 3's logistic regression on the breast-cancer data, with **malignant = 1** (the class we want to catch). Stratified 75/25 split, `random_state=0`. Test set: 143 tumours, 53 malignant. Figure script: [`posts/make_day04_image.py`](../posts/make_day04_image.py).
+> Setup for every number on this page: the same logistic regression method as Day 3, retrained on the breast-cancer data with **malignant = 1** (the class we want to catch). Stratified 75/25 split, `random_state=0`. Test set: 143 tumours, 53 malignant. Flipping the labels changes which rows the stratified split picks, so this is **not Day 3's test set**. That is why accuracy is 97.2% here and 96.5% there. Thresholds below are swept on the test set to illustrate the trade-off only. Figure script: [`posts/make_day04_image.py`](../posts/make_day04_image.py).
 
 ---
 
@@ -64,7 +64,7 @@ F1 ignores TN. That is a feature when negatives are plentiful and uninteresting.
 | 0.7 | 48 | 0 | 5 | 90 | 1.000 | 0.906 | 0.950 |
 | 0.9 | 47 | 0 | 6 | 90 | 1.000 | 0.887 | 0.940 |
 
-For cancer screening, a miss is far worse than a false alarm. Dropping to $t = 0.1$ cuts misses from 3 to 1 at the price of 10 extra biopsies. That is often the right call.
+For cancer screening, a miss is far worse than a false alarm. Dropping to $t = 0.1$ cuts misses from 3 to 1 at the price of 10 extra false alarms. That is often the right call.
 
 Ways to choose $t$:
 1. **Cost-based.** If a miss costs $c_{FN}$ and a false alarm costs $c_{FP}$, and the probabilities are calibrated, predict positive when $p \ge \frac{c_{FP}}{c_{FP} + c_{FN}}$.
@@ -207,7 +207,7 @@ Pitfalls:
 
 ## 10. Results on real data
 
-Breast-cancer test set, 143 tumours (53 malignant), Day 3's model:
+Breast-cancer test set, 143 tumours (53 malignant), logistic regression as described at the top:
 
 | Metric | From scratch | scikit-learn |
 |---|---|---|
@@ -223,7 +223,7 @@ Breast-cancer test set, 143 tumours (53 malignant), Day 3's model:
 | Situation | Report | Why |
 |---|---|---|
 | Balanced classes, equal costs | Accuracy, plus F1 | Simple and honest here |
-| Rare positives (fraud, disease, anomalies) | PR-AUC (AP), recall at fixed precision | ROC-AUC looks great no matter what |
+| Rare positives (fraud, disease, anomalies) | PR-AUC (AP), recall at fixed precision | ROC-AUC can stay high despite many false alarms |
 | Misses are expensive (screening) | Recall / sensitivity, F2 | Catch everything, accept false alarms |
 | False alarms are expensive (spam filter, blocking a customer) | Precision, F0.5 | Do not annoy good users |
 | You will rank, not threshold (search, triage queues) | ROC-AUC, precision@k | The order is what matters |
