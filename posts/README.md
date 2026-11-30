@@ -8,5 +8,6 @@ One short post per day of the [30 Days of ML Foundations](../README.md) plan, wi
 | 3 | Logistic regression | [post](day03_logistic_regression.md) · [image](day03_logistic_regression.png) | [guide](../notes/02_logistic_regression.md) |
 | 4 | Classification metrics | [post](day04_classification_metrics.md) · [image](day04_classification_metrics.png) | [guide](../notes/02b_classification_metrics.md) |
 | 5 | k-nearest neighbours | [post](day05_knn.md) · [image](day05_knn.png) | [guide](../notes/03_knn.md) |
+| 6 | Gaussian Naive Bayes | [post](day06_naive_bayes.md) · [image](day06_naive_bayes.png) | [guide](../notes/04_naive_bayes.md) |
 
 Regenerate a figure with, for example, `python posts/make_day02_image.py`.
