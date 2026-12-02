@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+# Kaggle data for Project 1: download it yourself, never commit it
+*.csv

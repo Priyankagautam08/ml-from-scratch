@@ -29,7 +29,7 @@
 | 4 | [Classification metrics](notes/02b_classification_metrics.md) | Confusion matrix, precision/recall, F1, ROC-AUC, log-loss, thresholds and class imbalance |
 | 5 | [k-nearest neighbours](notes/03_knn.md) | Vectorised pairwise distances, majority vote, choosing k, why scaling matters |
 | 6 | [Naive Bayes](notes/04_naive_bayes.md) | Bayes' rule, the independence assumption, Gaussian likelihoods in log-space |
-| 7 | Project 1 + drills | Credit-default mini-project with your own linear, logistic, KNN and NB; redo 2 drills against the clock |
+| 7 | [Project 1 + drills](notes/project1_credit_default.md) | Credit-default mini-project with your own linear, logistic, KNN and NB; redo 2 drills against the clock |
 
 </details>
 

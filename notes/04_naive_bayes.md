@@ -233,6 +233,6 @@ With $n$ examples, $d$ features and $C$ classes:
 
 ### What's next
 
-**Day 7 · Project 1 and drills:** a credit-default mini-project with linear, logistic, kNN and naive Bayes.
+**[Day 7 · Project 1 and drills](project1_credit_default.md):** a credit-default mini-project with linear, logistic, kNN and naive Bayes.
 
 **[K-means and k-means++ →](05_kmeans.md)** (Day 8) The first unsupervised algorithm.
