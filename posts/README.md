@@ -10,5 +10,6 @@ One short post per day of the [30 Days of ML Foundations](../README.md) plan, wi
 | 5 | k-nearest neighbours | [post](day05_knn.md) · [image](day05_knn.png) | [guide](../notes/03_knn.md) |
 | 6 | Gaussian Naive Bayes | [post](day06_naive_bayes.md) · [image](day06_naive_bayes.png) | [guide](../notes/04_naive_bayes.md) |
 | 7 | Project 1: credit default | [post](day07_credit_default.md) · [image](day07_credit_default.png) | [guide](../notes/project1_credit_default.md) |
+| 8 | K-means and k-means++ | [post](day08_kmeans.md) · [image](day08_kmeans.png) | [guide](../notes/05_kmeans.md) |
 
 Regenerate a figure with, for example, `python posts/make_day02_image.py`. Day 7 needs the Kaggle file: `python posts/make_day07_image.py path/to/cs-training.csv`.
