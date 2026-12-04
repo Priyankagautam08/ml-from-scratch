@@ -39,7 +39,7 @@
 | Day | Topic | What you do |
 |---|---|---|
 | 8 | [K-means](notes/05_kmeans.md) | Lloyd's algorithm, inertia, convergence; k-means++ seeding |
-| 9 | [Choosing k](notes/05_kmeans.md) | Elbow, silhouette, restarts; drills on KNN and Naive Bayes |
+| 9 | [Choosing k](notes/05b_choosing_k.md) | Elbow, silhouette, restarts; drills on KNN and Naive Bayes |
 | 10 | [Decision tree I](notes/06_decision_tree.md) | Gini vs entropy, information gain, best-split search over thresholds |
 | 11 | [Decision tree II](notes/06_decision_tree.md) | Recursive growth, stopping rules, depth vs overfitting; drill |
 | 12 | [Random forest](notes/07_random_forest.md) | Bootstrap samples, random feature subsets, majority vote, out-of-bag error |

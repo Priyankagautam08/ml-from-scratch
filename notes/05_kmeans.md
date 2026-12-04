@@ -276,6 +276,6 @@ Elbow in inertia, silhouette, gap statistic, or the downstream use. That is Day 
 
 ### What's next
 
-**Day 9 · Choosing k:** elbow, silhouette and restarts, plus drills on kNN and naive Bayes.
+**[Day 9 · Choosing k](05b_choosing_k.md):** elbow, silhouette and restarts, plus drills on kNN and naive Bayes.
 
 **[Decision tree (CART) →](06_decision_tree.md)** (Day 10) The first tree.
