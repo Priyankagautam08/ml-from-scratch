@@ -250,6 +250,6 @@ The entropy decrease from a split. It equals the mutual information between the 
 
 ### What's next
 
-**Day 11 · Decision tree II:** recursive growth, stopping rules, depth vs overfitting, plus a drill.
+**[Day 11 · Decision tree II](06b_tree_growth.md):** recursive growth, stopping rules, depth vs overfitting, plus a drill.
 
 **[Random forest →](07_random_forest.md)** (Day 12) Many unstable trees, averaged.

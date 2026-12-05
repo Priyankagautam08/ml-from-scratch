@@ -13,5 +13,6 @@ One short post per day of the [30 Days of ML Foundations](../README.md) plan, wi
 | 8 | K-means and k-means++ | [post](day08_kmeans.md) · [image](day08_kmeans.png) | [guide](../notes/05_kmeans.md) |
 | 9 | Choosing k | [post](day09_choosing_k.md) · [image](day09_choosing_k.png) | [guide](../notes/05b_choosing_k.md) |
 | 10 | Decision trees I: the best split | [post](day10_decision_tree.md) · [image](day10_decision_tree.png) | [guide](../notes/06_decision_tree.md) |
+| 11 | Decision trees II: when to stop | [post](day11_tree_growth.md) · [image](day11_tree_growth.png) | [guide](../notes/06b_tree_growth.md) |
 
 Regenerate a figure with, for example, `python posts/make_day02_image.py`. Day 7 needs the Kaggle file: `python posts/make_day07_image.py path/to/cs-training.csv`.
