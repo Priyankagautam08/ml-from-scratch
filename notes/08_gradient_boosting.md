@@ -310,6 +310,6 @@ Start with a forest as a quick baseline. Then tune a boosting model with early s
 
 ### What's next
 
-**Day 14 · Project 2 and drills:** a tabular project comparing a tree, a forest and boosting.
+**[Day 14 · Project 2 and drills](project2_tree_ensembles.md):** one tree, a random forest and gradient boosting on the Day 7 credit data.
 
 **[Linear SVM →](09_svm.md)** (Day 15) Week 3 starts with margins.

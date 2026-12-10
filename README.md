@@ -44,7 +44,7 @@
 | 11 | [Decision tree II](notes/06b_tree_growth.md) | Recursive growth, stopping rules, depth vs overfitting; drill |
 | 12 | [Random forest](notes/07_random_forest.md) | Bootstrap samples, random feature subsets, majority vote, out-of-bag error |
 | 13 | [Gradient boosting](notes/08_gradient_boosting.md) | Residuals as negative gradients, regression trees, learning rate vs number of trees |
-| 14 | Project 2 + drills | Fraud/credit tabular project: tree vs forest vs boosting; redo 2 drills |
+| 14 | [Project 2 + drills](notes/project2_tree_ensembles.md) | Fraud/credit tabular project: tree vs forest vs boosting; redo 2 drills |
 
 </details>
 
