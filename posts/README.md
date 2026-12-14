@@ -19,5 +19,7 @@ One short post per day of the [30 Days of ML Foundations](../README.md) plan, wi
 | 14 | Project 2: tree vs forest vs boosting | [post](day14_tree_ensembles.md) · [image](day14_tree_ensembles.png) | [guide](../notes/project2_tree_ensembles.md) |
 | 15 | Linear SVM | [post](day15_linear_svm.md) · [image](day15_linear_svm.png) | [guide](../notes/09_svm.md) |
 | 16 | Kernels and duality | [post](day16_kernels.md) · [image](day16_kernels.png) | [guide](../notes/09b_kernels.md) |
+| 17 | PCA | [post](day17_pca.md) · [image](day17_pca.png) | [guide](../notes/10_pca.md) |
+| 18 | PCA in practice | [post](day18_pca_in_practice.md) · [image](day18_pca_in_practice.png) | [guide](../notes/10b_pca_in_practice.md) |
 
 Regenerate a figure with, for example, `python posts/make_day02_image.py`. Days 7 and 14 need the Kaggle file: `python posts/make_day07_image.py path/to/cs-training.csv`.

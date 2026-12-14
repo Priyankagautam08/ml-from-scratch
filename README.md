@@ -56,7 +56,7 @@
 | 15 | [Linear SVM](notes/09_svm.md) | Margins, hinge loss, subgradient descent, the role of C |
 | 16 | [Kernels & duality](notes/09b_kernels.md) | The dual problem, the kernel trick (RBF) intuition; drill SVM |
 | 17 | [PCA](notes/10_pca.md) | Covariance, eigenvectors vs SVD, explained variance |
-| 18 | [PCA in practice](notes/10_pca.md) | Compression, visualisation, whitening, choosing the number of components; drill |
+| 18 | [PCA in practice](notes/10b_pca_in_practice.md) | Compression, visualisation, whitening, choosing the number of components; drill |
 | 19 | [Neural net: forward](notes/11_mlp.md) | Layers, ReLU, softmax, cross-entropy, He initialisation |
 | 20 | [Backpropagation](notes/11_mlp.md) | Derive the chain rule by hand, gradient checking with finite differences |
 | 21 | Project 3 + drills | Digits: PCA + MLP vs SVM, all from scratch; redo 2 drills |
