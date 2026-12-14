@@ -21,5 +21,8 @@ One short post per day of the [30 Days of ML Foundations](../README.md) plan, wi
 | 16 | Kernels and duality | [post](day16_kernels.md) · [image](day16_kernels.png) | [guide](../notes/09b_kernels.md) |
 | 17 | PCA | [post](day17_pca.md) · [image](day17_pca.png) | [guide](../notes/10_pca.md) |
 | 18 | PCA in practice | [post](day18_pca_in_practice.md) · [image](day18_pca_in_practice.png) | [guide](../notes/10b_pca_in_practice.md) |
+| 19 | Neural network: the forward pass | [post](day19_mlp_forward.md) · [image](day19_mlp_forward.png) | [guide](../notes/11_mlp.md) |
+| 20 | Backpropagation | [post](day20_backprop.md) · [image](day20_backprop.png) | [guide](../notes/11b_backprop.md) |
+| 21 | Project 3: PCA + MLP vs SVM on digits | [post](day21_digits.md) · [image](day21_digits.png) | [guide](../notes/project3_digits.md) |
 
 Regenerate a figure with, for example, `python posts/make_day02_image.py`. Days 7 and 14 need the Kaggle file: `python posts/make_day07_image.py path/to/cs-training.csv`.

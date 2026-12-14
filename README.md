@@ -58,8 +58,8 @@
 | 17 | [PCA](notes/10_pca.md) | Covariance, eigenvectors vs SVD, explained variance |
 | 18 | [PCA in practice](notes/10b_pca_in_practice.md) | Compression, visualisation, whitening, choosing the number of components; drill |
 | 19 | [Neural net: forward](notes/11_mlp.md) | Layers, ReLU, softmax, cross-entropy, He initialisation |
-| 20 | [Backpropagation](notes/11_mlp.md) | Derive the chain rule by hand, gradient checking with finite differences |
-| 21 | Project 3 + drills | Digits: PCA + MLP vs SVM, all from scratch; redo 2 drills |
+| 20 | [Backpropagation](notes/11b_backprop.md) | Derive the chain rule by hand, gradient checking with finite differences |
+| 21 | [Project 3 + drills](notes/project3_digits.md) | Digits: PCA + MLP vs SVM, all from scratch; redo 2 drills |
 
 </details>
 

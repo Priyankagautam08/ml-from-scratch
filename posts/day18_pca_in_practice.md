@@ -2,7 +2,7 @@
 
 ![PCA in practice](day18_pca_in_practice.png)
 
-"How many components should I keep?" On 1,797 handwritten digits, six common rules give six answers.
+How many components should you keep? On 1,797 handwritten digits, six common rules give six answers.
 
 🔹 **The rules disagree.**
 - 80% of variance: 13 components
