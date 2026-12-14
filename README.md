@@ -54,7 +54,7 @@
 | Day | Topic | What you do |
 |---|---|---|
 | 15 | [Linear SVM](notes/09_svm.md) | Margins, hinge loss, subgradient descent, the role of C |
-| 16 | [Kernels & duality](notes/09_svm.md) | The dual problem, the kernel trick (RBF) intuition; drill SVM |
+| 16 | [Kernels & duality](notes/09b_kernels.md) | The dual problem, the kernel trick (RBF) intuition; drill SVM |
 | 17 | [PCA](notes/10_pca.md) | Covariance, eigenvectors vs SVD, explained variance |
 | 18 | [PCA in practice](notes/10_pca.md) | Compression, visualisation, whitening, choosing the number of components; drill |
 | 19 | [Neural net: forward](notes/11_mlp.md) | Layers, ReLU, softmax, cross-entropy, He initialisation |

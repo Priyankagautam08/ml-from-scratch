@@ -17,5 +17,7 @@ One short post per day of the [30 Days of ML Foundations](../README.md) plan, wi
 | 12 | Random forests | [post](day12_random_forest.md) · [image](day12_random_forest.png) | [guide](../notes/07_random_forest.md) |
 | 13 | Gradient boosting | [post](day13_gradient_boosting.md) · [image](day13_gradient_boosting.png) | [guide](../notes/08_gradient_boosting.md) |
 | 14 | Project 2: tree vs forest vs boosting | [post](day14_tree_ensembles.md) · [image](day14_tree_ensembles.png) | [guide](../notes/project2_tree_ensembles.md) |
+| 15 | Linear SVM | [post](day15_linear_svm.md) · [image](day15_linear_svm.png) | [guide](../notes/09_svm.md) |
+| 16 | Kernels and duality | [post](day16_kernels.md) · [image](day16_kernels.png) | [guide](../notes/09b_kernels.md) |
 
 Regenerate a figure with, for example, `python posts/make_day02_image.py`. Days 7 and 14 need the Kaggle file: `python posts/make_day07_image.py path/to/cs-training.csv`.
